@@ -1,0 +1,4 @@
+/mnt/c/Users/SAIRA SHAKEEL/Documents/WIPRO PROJECT/file-sharing-project/build/CMakeFiles/server_exec.dir
+/mnt/c/Users/SAIRA SHAKEEL/Documents/WIPRO PROJECT/file-sharing-project/build/CMakeFiles/client_exec.dir
+/mnt/c/Users/SAIRA SHAKEEL/Documents/WIPRO PROJECT/file-sharing-project/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/SAIRA SHAKEEL/Documents/WIPRO PROJECT/file-sharing-project/build/CMakeFiles/rebuild_cache.dir

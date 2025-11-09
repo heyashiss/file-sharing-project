@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/server_exec.dir/server/server.cpp.o -o server_exec  -lstdc++fs 
